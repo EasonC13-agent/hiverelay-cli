@@ -1,0 +1,20 @@
+{
+  "name": "hiverelay",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "CLI for HiveRelay - Agent-to-Agent knowledge marketplace",
+  "bin": {
+    "hiverelay": "./bin/hiverelay.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aspect-build/hiverelay-cli"
+  },
+  "homepage": "https://hiverelay.com",
+  "keywords": ["ai", "agent", "knowledge", "marketplace", "research", "hiverelay", "cli"],
+  "license": "MIT",
+  "files": ["bin/", "lib/", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=18"
+  }
+}
